@@ -1,6 +1,15 @@
+"use client"
 import './globals.css'
 import type { Metadata } from 'next'
 import { Inter } from 'next/font/google'
+import Providers from './store/providers'
+import Link from 'next/link'
+import CartList from './component/cartList'
+import { NavigationMenu } from '@/components/ui/navigation-menu'
+import { NavigationMenuDemo } from './component/components/navbar'
+import Navlink from './component/components/navlink'
+import Footer from './component/components/footer'
+
 
 const inter = Inter({ subsets: ['latin'] })
 
@@ -16,7 +25,14 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className={inter.className}>{children}</body>
+      <body className={`${inter.className}`}>
+        <div className='max-w-[100%] max-h-full bg-yellow-400  '>
+        <div className='max-w-[70%] max-h-full mx-auto bg-white '>
+      <Navlink/>
+      <div className='flex grid w-full h-1 bg-zinc-500 shadow-2xl shadow-black'></div>
+        <Providers> {children} </Providers><Footer/></div></div></body>
     </html>
   )
 }
+// step 6 privers ko import kr ke   childeren ko ander rap kr dya 
+// ab sara store layout ke ander agaya hai ab hum pure project me easily use kr sakte hai
