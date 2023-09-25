@@ -2,14 +2,7 @@
 
 import * as React from "react"
 import Link from "next/link"
-import  bg from  "../../../../public/bg.jpg"
-import  broast from  "../../../../public/broast.jpg"
-import  pizza from  "../../../../public/pizza.jpg"
-import  roll from  "../../../../public/roll.jpg"
-import  tikkab from  "../../../../public/tikkab.jpg"
-import  fries from  "../../../../public/fries.jpg"
-import  fish from  "../../../../public/fish.jpg"
-import  biryani from  "../../../../public/biryani.jpg"
+
 
 import { cn } from "@/lib/utils"
 
