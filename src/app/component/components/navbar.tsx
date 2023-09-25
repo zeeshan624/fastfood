@@ -27,56 +27,56 @@ import Image from "next/image"
 
 const components: {  href: string; title:any }[] = [
   {
-    title: <div className="flex"><Image src={require("../../../../public/hero1.jpg")} alt="pic" width={100} height={100} className="h-8 w-10"/>
+    title: <div className="flex"><Image src={require("../../../../public/bg.jpeg")} alt="pic" width={100} height={100} className="h-8 w-10"/>
      <h1 className=" flex items-center justify-center ml-4 scroll-m-20 border-b pb-2 text-lg font-semibold tracking-tight transition-colors first:mt-0">Burger</h1>  </div>,
    
     href: "/docs/primitives/alert-dialog",
     
   },
   {
-    title: <div className="flex"><Image src={broast} alt="pic" width={100} height={100} className="h-8 w-10"/>
+    title: <div className="flex"><Image  src={require("../../../../public/broast.jpeg")} alt="pic" width={100} height={100} className="h-8 w-10"/>
      <h1 className=" rounded-3xl flex items-center justify-center ml-4 scroll-m-20 border-b pb-2 text-lg font-semibold tracking-tight transition-colors first:mt-0">Broast</h1>  </div>,
    
     href: "/docs/primitives/alert-dialog",
     
   },
   {
-    title: <div className="flex"><Image src={tikkab} alt="pic" width={100} height={100} className="h-8 w-10"/>
+    title: <div className="flex"><Image  src={require("../../../../public/tikkab.jpeg")} alt="pic" width={100} height={100} className="h-8 w-10"/>
      <h1 className=" flex items-center justify-center ml-4 scroll-m-20 border-b pb-2 text-lg font-semibold tracking-tight transition-colors first:mt-0">Tikka Boti</h1>  </div>,
    
     href: "/docs/primitives/alert-dialog",
     
   },
   {
-    title: <div className="flex"><Image src={fries} alt="pic" width={100} height={100} className="h-8 w-10"/>
+    title: <div className="flex"><Image src={require("../../../../public/fries.jpeg")} alt="pic" width={100} height={100} className="h-8 w-10"/>
      <h1 className=" flex items-center justify-center ml-4 scroll-m-20 border-b pb-2 text-lg font-semibold tracking-tight transition-colors first:mt-0">Fries</h1>  </div>,
    
     href: "/docs/primitives/alert-dialog",
     
   },
   {
-    title: <div className="flex"><Image src={fish} alt="pic" width={100} height={100} className="h-8 w-10"/>
+    title: <div className="flex"><Image  src={require("../../../../public/fries.jpeg")} alt="pic" width={100} height={100} className="h-8 w-10"/>
      <h1 className=" flex items-center justify-center ml-4 scroll-m-20 border-b pb-2 text-lg font-semibold tracking-tight transition-colors first:mt-0">Grill Fish</h1>  </div>,
    
     href: "/docs/primitives/alert-dialog",
     
   },
   {
-    title: <div className="flex"><Image src={pizza} alt="pic" width={100} height={100} className="h-8 w-10"/>
+    title: <div className="flex"><Image  src={require("../../../../public/pizza.jpeg")} alt="pic" width={100} height={100} className="h-8 w-10"/>
      <h1 className=" flex items-center justify-center ml-4 scroll-m-20 border-b pb-2 text-lg font-semibold tracking-tight transition-colors first:mt-0">Pizza</h1>  </div>,
    
     href: "/docs/primitives/alert-dialog",
     
   },
   {
-    title: <div className="flex"><Image src={roll} alt="pic" width={100} height={100} className="h-8 w-10"/>
+    title: <div className="flex"><Image  src={require("../../../../public/roll.jpeg")} alt="pic" width={100} height={100} className="h-8 w-10"/>
      <h1 className=" flex items-center justify-center ml-4 scroll-m-20 border-b pb-2 text-lg font-semibold tracking-tight transition-colors first:mt-0">Roll</h1>  </div>,
    
     href: "/docs/primitives/alert-dialog",
     
   },
   {
-    title: <div className="flex"><Image src={biryani} alt="pic" width={100} height={100} className="h-8 w-10"/>
+    title: <div className="flex"><Image  src={require("../../../../public/biryani.jpeg")}alt="pic" width={100} height={100} className="h-8 w-10"/>
      <h1 className=" flex items-center justify-center ml-4 scroll-m-20 border-b pb-2 text-lg font-semibold tracking-tight transition-colors first:mt-0">Biryani</h1>  </div>,
    
     href: "/docs/primitives/alert-dialog",
