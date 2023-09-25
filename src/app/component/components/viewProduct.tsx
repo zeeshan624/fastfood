@@ -44,7 +44,7 @@ const ViewProduct = () => {
             <Image
               alt="ecommerce"
               className="object-cover object-center w-full h-full block"
-              src={require("../../../../public/pizza.jpg")}
+              src={require("../../../../public/pizza.jpeg")}
                height={500}width={500} 
             />
           </div>
@@ -69,7 +69,7 @@ const ViewProduct = () => {
             <Image
               alt="ecommerce"
               className="object-cover object-center w-full h-full block"
-              src={require("../../../../public/biryani.jpg")}
+              src={require("../../../../public/biryani.jpeg")}
                height={500}width={500} 
             />
           </div>
@@ -95,7 +95,7 @@ const ViewProduct = () => {
             <Image
               alt="ecommerce"
               className="object-cover object-center w-full h-full block"
-              src={require("../../../../public/broast.jpg")}
+              src={require("../../../../public/broast.jpeg")}
                height={500}width={500} 
             />
           </div>
@@ -119,7 +119,7 @@ const ViewProduct = () => {
             <Image
               alt="ecommerce"
               className="object-cover object-center w-full h-full block"
-              src={require("../../../../public/fish.jpg")}
+              src={require("../../../../public/fish.jpeg")}
                height={500}width={500} 
             />
           </div>
@@ -143,7 +143,7 @@ const ViewProduct = () => {
             <Image
               alt="ecommerce"
               className="object-cover object-center w-full h-full block"
-              src={require("../../../../public/fries.jpg")}
+              src={require("../../../../public/fries.jpeg")}
                height={500}width={500} 
             />
           </div>
