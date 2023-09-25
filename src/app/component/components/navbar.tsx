@@ -27,7 +27,7 @@ import Image from "next/image"
 
 const components: {  href: string; title:any }[] = [
   {
-    title: <div className="flex"><Image src={bg} alt="pic" width={100} height={100} className="h-8 w-10"/>
+    title: <div className="flex"><Image src={require("../../../../public/hero1.jpg")} alt="pic" width={100} height={100} className="h-8 w-10"/>
      <h1 className=" flex items-center justify-center ml-4 scroll-m-20 border-b pb-2 text-lg font-semibold tracking-tight transition-colors first:mt-0">Burger</h1>  </div>,
    
     href: "/docs/primitives/alert-dialog",
