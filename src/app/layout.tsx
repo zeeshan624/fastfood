@@ -4,7 +4,7 @@ import type { Metadata } from 'next'
 import { Inter } from 'next/font/google'
 import Providers from './store/providers'
 import Link from 'next/link'
-import CartList from './component/cartList'
+
 import { NavigationMenu } from '@/components/ui/navigation-menu'
 import { NavigationMenuDemo } from './component/components/navbar'
 import Navlink from './component/components/navlink'
@@ -27,7 +27,7 @@ export default function RootLayout({
     <html lang="en">
       <body className={`${inter.className}`}>
         <div className='max-w-[100%] max-h-full bg-yellow-400  '>
-        <div className='max-w-[70%] max-h-full mx-auto bg-white '>
+        <div className=' max-h-full mx-auto bg-white '>
       <Navlink/>
       <div className='flex grid w-full h-1 bg-zinc-500 shadow-2xl shadow-black'></div>
         <Providers> {children} </Providers><Footer/></div></div></body>

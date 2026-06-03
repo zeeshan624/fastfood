@@ -1,39 +1,70 @@
+import { Cart } from '@/app/utils/types'
 import { createSlice } from '@reduxjs/toolkit'
-import type { PayloadAction } from '@reduxjs/toolkit'
-import { useAmp } from 'next/amp'
-import { useSelector } from 'react-redux'
-import { useAppDispatch } from '../hooks'
-// import type { RootState } from '../../app/store'
 
-interface CartState{
-    name:string,
-    catergory:string,
-    qty:any
-    rating?:any
-}
-const initialState:CartState[]=[]
 
-const cartSlice =createSlice({ //create slice by default fuction define hai 
-    name:"cart",                 //is me jo parameter pass kye hai ye object me defice varialble ap change kr sakte hai but define paramteer ye rkne hai
-    initialState,
-    reducers:{                  //jo be apki pure page project pe fuction defince krna wo reducer me define dena hoga 
-        addCart(state,{payload}){
-             // yha payload islye likha state me job data ara hai wo payload me ara hai
-             const obj= state.find((cart)=>cart.name==payload.name)
-             if(obj){
-                ++obj.qty
-                const newState=state.filter((cart)=>cart.name!==obj.name)
-                state=[...newState,obj]
-                return;
-            }
-        state.push(payload)
-            }  ,  
-        deleteCart(state,action){
-            return state.filter(cart=>cart.name!==action.payload)
-        }
-    }
-})
 
-export const  {addCart,deleteCart}=cartSlice.actions //ye reduccer fucntion is lye export kr rahe take tmam page isko import kr sake 
-// cartSlice.actin by default is tarh likha documetns me
-export default cartSlice.reducer // productSlice.reducer doumentation ke mtabiq is trah likha hai  
+// Define the initial state using that type
+const initialState: Cart[] = []
+export const cartslice = createSlice({
+  name: 'counter',
+  // `createSlice` will infer the state type from the `initialState` argument
+  initialState,
+  reducers: {
+  //  add to cart funtionality
+  addToCard(state,action){
+
+    let uuid=Math.floor(1000+Math.random  ()*9000);
+    let newObj={...action.payload,uuid};
+    state.push(newObj);
+  },  
+
+  // delete from cart
+delItem(state,{payload}){
+  return state.filter((val)=>val.uuid!==payload)
+},
+
+  // add from cart
+  addtoCart(state,action){
+    let obj =state.find(
+      (val)=>
+    val.id ==action.payload.id &&
+    
+    val.size ==action.payload.size 
+     );
+     if(obj){
+      ++obj.qty;
+      let newState=state.filter((val)=>val.id!==obj?.id )
+      state=[...newState,obj];
+      return;
+
+     }
+  },
+  // subtract tiem
+  subCart(state,action){
+    let obj =state.find(
+      (val)=>
+    val.id ==action.payload.id &&
+    
+    val.size ==action.payload.size 
+     );
+     if(obj !==undefined){
+     if (obj.qty<=1){
+      return state.filter((val)=>val.uuid!==obj?.uuid)
+
+     }
+     --obj.qty;
+     let newState=state.filter((val)=>val.uuid==obj?.uuid)
+     state=[...newState,obj]
+     return
+     }
+  }
+
+
+  },
+});
+
+export const { addToCard ,delItem,addtoCart,subCart} = cartslice.actions
+
+
+
+export default cartslice.reducer
